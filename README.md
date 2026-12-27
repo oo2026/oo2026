@@ -22,8 +22,16 @@ How much does it help to choose the next experiment after seeing the previous ou
 **[Sharp adaptivity gaps for distinguishing Markov processes with state copying](https://github.com/oo2026/markov-state-copying)**  
 [Paper](https://github.com/oo2026/markov-state-copying/blob/main/markov-state-copying.pdf) · [Citation](https://github.com/oo2026/markov-state-copying/blob/main/CITATION.cff)
 
+### Mathematics · Equidistribution
+
+How many fixed observations can detect equidistribution of arithmetic progressions on the circle? Two continuous tests suffice. If each test must be a shifted clipped cosine, the minimum is three.
+
+**[Finite tests for equidistribution of arithmetic progressions on the circle](https://github.com/oo2026/oo2026/blob/main/mathematics/circle-tests/circle-tests.pdf)** · PDF
+
 ## 研究方向
 
 我从自然哲学的角度研究智能与技术进步，关心一个系统如何在资源有限的条件下形成认识，又如何依据观察改变行动。
 
-目前公开的两篇论文从两个方向讨论这个问题。[对称性与记忆](https://github.com/oo2026/orbit-types)研究表示必须保留哪些结构，[概率与自适应实验](https://github.com/oo2026/markov-state-copying)研究根据观察调整行动的价值。
+[对称性与记忆](https://github.com/oo2026/orbit-types)研究表示必须保留哪些结构，[概率与自适应实验](https://github.com/oo2026/markov-state-copying)研究根据观察调整行动的价值。
+
+[圆周上的等分布检验](https://github.com/oo2026/oo2026/blob/main/mathematics/circle-tests/circle-tests.pdf)研究有限个固定观测能否判定一列等差数列趋于均匀分布。
