@@ -1,5 +1,7 @@
 # What can an empty repository tell us?
 
+[**What remains of an act?**](overview.md) · A short introduction
+
 Suppose a catalogue tells you that a repository was called `0`. Its author remembers the name starting with a minus sign. The link works. **Have you found the right repository?**
 
 On 31 December 2026, Kaiyuan Zheng and an AI agent took part in an experiment on GitHub. They deliberately left the repositories without commits. What Git could tell a reader about their contents was the same in each case. The acts that brought them into existence had different histories.

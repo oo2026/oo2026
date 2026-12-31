@@ -50,4 +50,6 @@ For [github.com/oo2026/-0](https://github.com/oo2026/-0) (GitHub repository ID 1
 
 </details>
 
+[**What remains of an act?**](https://github.com/oo2026/oo2026/blob/main/acts/overview.md) · A short introduction
+
 [What can an empty repository tell us about the act that created it?](https://github.com/oo2026/oo2026/tree/main/acts) · [Repeat the observation](https://github.com/oo2026/oo2026/blob/main/acts/continue.md)
