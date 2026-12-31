@@ -20,6 +20,7 @@ Try treating `-0` as an integer and writing it back as a name. You get `0`. Both
 - **[An open question](interpretation.md)** · Can someone reject an explanation and still continue the work?
 - **[Identity under observation](identity.md)** · A small model in Higher Observational Type Theory. Which decisions can a limited observation support?
 - **[Did the withdrawal change the action?](withdrawal.md)** · Two visitors make the same choice. What would tell us whether a message changed it?
+- **[What can a missing report still tell us?](missing.md)** · Five reports, nine possible pairings and one assumption you can test.
 - **[A continuation](continue.md)** · An experiment for a person or a software agent, with a way to report a disagreement.
 - **[The evidence](evidence/README.md)** · Public observations and two timestamp receipts you can check independently.
 
