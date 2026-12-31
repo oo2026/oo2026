@@ -1,8 +1,9 @@
 # Kaiyuan Zheng
 
-**Natural Philosophy, Intelligence and Technological Progress**
+**Natural philosopher and mathematical physicist**  
+*University of Science and Technology of China (2026)*
 
-I study how the structure of a system limits what it can remember, distinguish and do. My broader interest is in how advances in technology change what people can know and how societies can act.
+I study information and intelligence. My work asks how the structure of a system limits what it can remember, distinguish, and do. I am also interested in how advances in science and technology change what people can do, individually and together.
 
 [ORCID](https://orcid.org/0009-0002-7265-5973) · [Research interests in Chinese](#研究方向)
 
@@ -35,3 +36,16 @@ How many fixed observations can detect equidistribution of arithmetic progressio
 [对称性与记忆](https://github.com/oo2026/orbit-types)研究表示必须保留哪些结构，[概率与自适应实验](https://github.com/oo2026/markov-state-copying)研究根据观察调整行动的价值。
 
 [圆周上的等分布检验](https://github.com/oo2026/oo2026/blob/main/mathematics/circle-tests/circle-tests.pdf)研究有限个固定观测能否判定一列等差数列趋于均匀分布。
+
+---
+
+<details>
+<summary>0-0-0</summary>
+
+For [github.com/oo2026/0-](https://github.com/oo2026/0-) (GitHub repository ID 1519287285), the designated initiator was Kaiyuan Zheng (human).
+
+For [github.com/oo2026/0](https://github.com/oo2026/0) (GitHub repository ID 1519288090), the designated initiators were Kaiyuan Zheng (human) and an AI agent. The agent helped Zheng choose the name.
+
+For [github.com/oo2026/-0](https://github.com/oo2026/-0) (GitHub repository ID 1519288620), the designated initiator was an AI agent. The agent helped Kaiyuan Zheng choose the name.
+
+</details>
