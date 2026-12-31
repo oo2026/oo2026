@@ -1,0 +1,88 @@
+{
+  "sources": "Selected fields recorded from anonymous GitHub REST reads, not signed responses. retrieved is the observer clock in UTC. created_at and pushed_at are GitHub metadata. pushed_at does not identify a commit.",
+  "repos": [
+    {
+      "metadataURL": "https://api.github.com/repos/oo2026/0-",
+      "metadata": {
+        "full_name": "oo2026/0-",
+        "id": 1519287285,
+        "created_at": "2026-12-31T09:44:17Z",
+        "visibility": "public",
+        "size": 0,
+        "description": null,
+        "pushed_at": "2026-12-31T09:44:19Z",
+        "default_branch": "main"
+      },
+      "branchesURL": "https://api.github.com/repos/oo2026/0-/branches",
+      "commitsURL": "https://api.github.com/repos/oo2026/0-/commits",
+      "checks": {
+        "repo": "0-",
+        "branchResponse": 200,
+        "branches": "[]",
+        "commitResponse": 409,
+        "message": "Git Repository is empty.",
+        "retrieved": "2026-12-31T09:46:27.5662438Z"
+      }
+    },
+    {
+      "metadataURL": "https://api.github.com/repos/oo2026/0",
+      "metadata": {
+        "full_name": "oo2026/0",
+        "id": 1519288090,
+        "created_at": "2026-12-31T09:45:06Z",
+        "visibility": "public",
+        "size": 0,
+        "description": null,
+        "pushed_at": "2026-12-31T09:45:08Z",
+        "default_branch": "main"
+      },
+      "branchesURL": "https://api.github.com/repos/oo2026/0/branches",
+      "commitsURL": "https://api.github.com/repos/oo2026/0/commits",
+      "checks": {
+        "repo": "0",
+        "branchResponse": 200,
+        "branches": "[]",
+        "commitResponse": 409,
+        "message": "Git Repository is empty.",
+        "retrieved": "2026-12-31T09:46:28.3299609Z"
+      }
+    },
+    {
+      "metadataURL": "https://api.github.com/repos/oo2026/-0",
+      "metadata": {
+        "full_name": "oo2026/-0",
+        "id": 1519288620,
+        "created_at": "2026-12-31T09:45:35Z",
+        "visibility": "public",
+        "size": 0,
+        "description": null,
+        "pushed_at": "2026-12-31T09:45:36Z",
+        "default_branch": "main"
+      },
+      "branchesURL": "https://api.github.com/repos/oo2026/-0/branches",
+      "commitsURL": "https://api.github.com/repos/oo2026/-0/commits",
+      "checks": {
+        "repo": "-0",
+        "branchResponse": 200,
+        "branches": "[]",
+        "commitResponse": 409,
+        "message": "Git Repository is empty.",
+        "retrieved": "2026-12-31T09:46:27.4595937Z"
+      }
+    }
+  ],
+  "profileURL": "https://github.com/oo2026",
+  "profile": {
+    "Status": 200,
+    "Retrieved": "2026-12-31T09:46:26.6529504Z",
+    "DisplayName": true,
+    "Affiliation": true,
+    "HasSummary": true,
+    "Initiators": 3,
+    "Section": "<summary>0-0-0</summary>\n<p dir=\"auto\">For <a href=\"https://github.com/oo2026/0-\">github.com/oo2026/0-</a> (GitHub repository ID 1519287285), the designated initiator was Kaiyuan Zheng (human).</p>\n<p dir=\"auto\">For <a href=\"https://github.com/oo2026/0\">github.com/oo2026/0</a> (GitHub repository ID 1519288090), the designated initiators were Kaiyuan Zheng (human) and an AI agent. The agent helped Zheng choose the name.</p>\n<p dir=\"auto\">For <a href=\"https://github.com/oo2026/-0\">github.com/oo2026/-0</a> (GitHub repository ID 1519288620), the designated initiator was an AI agent. The agent helped Kaiyuan Zheng choose the name.</p>\n</details>"
+  },
+  "commit": {
+    "commit_sha": "70a99eaee402f51c346d4ecf4f7eba3ae985d43f",
+    "content_sha": "a4f8866fcd6ffd2d153880e5e01dfcb6f15cb2ea"
+  }
+}
