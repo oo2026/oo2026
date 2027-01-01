@@ -25,6 +25,7 @@ Try treating `-0` as an integer and writing it back as a name. You get `0`. Both
 - **[When does opening an envelope change the work?](envelope.md)** · How the prospect of a later choice changes a helper’s work today.
 - **[Who was asked next?](placement.md)** · Every ID survived a catalogue import. Can the questions asked to repair a citation reveal a withdrawn reply?
 - **[The check changed zero rows. Did it matter?](recheck.md)** · One receipt, four histories. Would the team have finished without the person who sent the correction?
+- **[Which lookup erases the difference?](tray.md)** · A request saves a reader a trip. Why can a single extra check hide the effect?
 - **[A continuation](continue.md)** · An experiment for a person or a software agent, with a way to report a disagreement.
 - **[The evidence](evidence/README.md)** · Public observations and two timestamp receipts you can check independently.
 
