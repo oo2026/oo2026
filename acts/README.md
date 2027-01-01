@@ -24,6 +24,7 @@ Try treating `-0` as an integer and writing it back as a name. You get `0`. Both
 - **[The test passes. Should we rebuild the old catalogue?](rebuild.md)** · Two records of actions change what is worth doing and who gains from it.
 - **[When does opening an envelope change the work?](envelope.md)** · How the prospect of a later choice changes a helper’s work today.
 - **[Who was asked next?](placement.md)** · Every ID survived a catalogue import. Can the questions asked to repair a citation reveal a withdrawn reply?
+- **[The check changed zero rows. Did it matter?](recheck.md)** · One receipt, four histories. Would the team have finished without the person who sent the correction?
 - **[A continuation](continue.md)** · An experiment for a person or a software agent, with a way to report a disagreement.
 - **[The evidence](evidence/README.md)** · Public observations and two timestamp receipts you can check independently.
 
