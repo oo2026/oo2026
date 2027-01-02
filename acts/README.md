@@ -29,6 +29,7 @@ Try treating `-0` as an integer and writing it back as a name. You get `0`. Both
 - **[Can we forget a retired program?](handoff.md)** · Every pair of programs can resume a draft safely. What goes wrong when a third takes a turn?
 - **[Did either reply answer the second request?](replies.md)** · Two damaged slips settle a question about two complete reports. Which single field would identify a reply?
 - **[Should an idle check-in disappear?](idle.md)** · Clearing a check-in rescues one report. Why do more reports go missing when the desks know the rule?
+- **[Which field did the reader lose?](slip.md)** · One question recovers a missing name or desk. How can a morning answer change who needs to ask that afternoon?
 - **[A continuation](continue.md)** · An experiment for a person or a software agent, with a way to report a disagreement.
 - **[The evidence](evidence/README.md)** · Public observations and two timestamp receipts you can check independently.
 
